@@ -1,0 +1,7 @@
+world/
+resources/
+players/
+__pycache__
+.venv/
+*.pyc
+.git/
